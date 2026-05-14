@@ -1,0 +1,16 @@
+Match_ID,Date,Team1,Team2,Winner,Top_Scorer,Runs,Wickets,Venue
+1,2025-03-22,CSK,MI,CSK,Ruturaj Gaikwad,78,2,Chennai
+2,2025-03-23,RCB,KKR,RCB,Virat Kohli,85,1,Bangalore
+3,2025-03-24,SRH,RR,SRH,Travis Head,72,3,Hyderabad
+4,2025-03-25,DC,PBKS,PBKS,Shikhar Dhawan,65,4,Delhi
+5,2025-03-26,GT,LSG,GT,Shubman Gill,90,2,Ahmedabad
+6,2025-03-27,MI,RCB,MI,Rohit Sharma,88,1,Mumbai
+7,2025-03-28,KKR,CSK,KKR,Andre Russell,60,5,Kolkata
+8,2025-03-29,RR,DC,RR,Sanju Samson,74,2,Jaipur
+9,2025-03-30,PBKS,SRH,SRH,Abhishek Sharma,67,3,Mohali
+10,2025-03-31,LSG,GT,LSG,KL Rahul,81,1,Lucknow
+11,2025-04-01,CSK,RCB,CSK,Ravindra Jadeja,55,4,Chennai
+12,2025-04-02,MI,SRH,SRH,Heinrich Klaasen,92,2,Mumbai
+13,2025-04-03,KKR,PBKS,KKR,Sunil Narine,48,5,Kolkata
+14,2025-04-04,RR,GT,GT,David Miller,70,3,Jaipur
+15,2025-04-05,DC,LSG,LSG,Nicholas Pooran,76,2,Delhi
